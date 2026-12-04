@@ -30,7 +30,7 @@ tier: T1  # T分级: T2=直接做 / T1=先请示 / T0=一律拒
 
 ## 发现的问题
 
-- **某档案库 断链**：SKILL.md 踩坑 #7 写 `python3 <工具目录>/strip_html.py`，但 `<数据根>/tools` 目录不存在。**已修复（2026-08-02）**：补写 `<工具目录>/strip_html.py`（去 script/style 块 → 块级标签转换行 → 实体解码 → 压缩空行），实测可用。（踩坑现位于 `skills/twin-vision-archive/references/06-踩坑记录.md`）
+- **某档案库 断链**：SKILL.md 踩坑 #7 写 `python3 <工具目录>/strip_html.py`，但那个工具目录不存在。**已修复（2026-08-02）**：补写 `<工具目录>/strip_html.py`（去 script/style 块 → 块级标签转换行 → 实体解码 → 压缩空行），实测可用。（踩坑现位于 `skills/twin-vision-archive/references/06-踩坑记录.md`）
 
 ## ⚠️ 新建 skill 的坑：必须用 skill_manage create，不能 write_file 直写
 
